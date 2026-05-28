@@ -1,26 +1,27 @@
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { useParams, useNavigate } from "react-router-dom";
-import { ArrowLeft, Gauge, Droplets, Wrench, Fuel, AlertTriangle } from "lucide-react";
-import { api } from "../api/client";
+import { ArrowLeft, Gauge, Droplets, Wrench, Fuel, AlertTriangle, Pencil, Trash2 } from "lucide-react";
+import { useFleet } from "../context/FleetContext";
+import type { TruckFormData } from "../context/FleetContext";
 import TruckStatusBadge from "../components/TruckStatusBadge";
-import type { TruckDetail as TruckDetailType, TruckStatus } from "../types";
+import TruckFormModal from "../components/TruckFormModal";
+import ConfirmModal from "../components/ConfirmModal";
+import type { TruckStatus } from "../types";
 
 function PsiBar({ label, psi }: { label: string; psi: number }) {
   const isLow = psi < 85;
-  const pct = Math.min((psi / 130) * 100, 100);
   return (
     <div className="space-y-1.5">
       <div className="flex justify-between items-center">
         <span className="text-xs text-gray-400 font-medium">{label}</span>
         <span className={`text-xs font-bold ${isLow ? "text-red-600" : "text-gray-700"}`}>
-          {psi.toFixed(1)} PSI
-          {isLow && <span className="ml-1 text-red-500">⚠</span>}
+          {psi.toFixed(1)} PSI{isLow && " ⚠"}
         </span>
       </div>
       <div className="h-1.5 bg-gray-100 rounded-full overflow-hidden">
         <div
-          className={`h-full rounded-full transition-all ${isLow ? "bg-red-400" : "bg-emerald-400"}`}
-          style={{ width: `${pct}%` }}
+          className={`h-full rounded-full ${isLow ? "bg-red-400" : "bg-emerald-400"}`}
+          style={{ width: `${Math.min((psi / 130) * 100, 100)}%` }}
         />
       </div>
     </div>
@@ -28,21 +29,20 @@ function PsiBar({ label, psi }: { label: string; psi: number }) {
 }
 
 function OilBar({ pct }: { pct: number }) {
-  const isLow = pct < 15;
-  const isWarn = pct < 30;
-  const color = isLow ? "bg-red-400" : isWarn ? "bg-amber-400" : "bg-emerald-400";
-  const text = isLow ? "text-red-600" : isWarn ? "text-amber-600" : "text-gray-700";
+  const isLow = pct < 15, isWarn = pct < 30;
   return (
     <div className="space-y-1.5">
       <div className="flex justify-between items-center">
         <span className="text-xs text-gray-400 font-medium">Oil Reserve</span>
-        <span className={`text-xs font-bold ${text}`}>
-          {pct.toFixed(1)}%
-          {isLow && <span className="ml-1">⚠</span>}
+        <span className={`text-xs font-bold ${isLow ? "text-red-600" : isWarn ? "text-amber-600" : "text-gray-700"}`}>
+          {pct.toFixed(1)}%{isLow && " ⚠"}
         </span>
       </div>
       <div className="h-2.5 bg-gray-100 rounded-full overflow-hidden">
-        <div className={`h-full rounded-full transition-all ${color}`} style={{ width: `${pct}%` }} />
+        <div
+          className={`h-full rounded-full ${isLow ? "bg-red-400" : isWarn ? "bg-amber-400" : "bg-emerald-400"}`}
+          style={{ width: `${pct}%` }}
+        />
       </div>
     </div>
   );
@@ -56,30 +56,22 @@ function fmt(s: string | null) {
 export default function TruckDetail() {
   const { truckId } = useParams<{ truckId: string }>();
   const navigate = useNavigate();
-  const [truck, setTruck] = useState<TruckDetailType | null>(null);
-  const [allIds, setAllIds] = useState<string[]>([]);
-  const [loading, setLoading] = useState(true);
+  const { trucks, updateTruck, deleteTruck } = useFleet();
+  const [editOpen, setEditOpen] = useState(false);
+  const [deleteOpen, setDeleteOpen] = useState(false);
 
-  useEffect(() => {
-    api.getTrucks().then((t) => setAllIds(t.map((x) => x.truck_id)));
-  }, []);
-
-  useEffect(() => {
-    if (!truckId) return;
-    setLoading(true);
-    api.getTruck(truckId).then(setTruck).finally(() => setLoading(false));
-  }, [truckId]);
-
-  if (loading) {
-    return (
-      <div className="flex items-center justify-center h-full">
-        <div className="w-8 h-8 border-2 border-gray-200 border-t-emerald-500 rounded-full animate-spin" />
-      </div>
-    );
-  }
+  const truck = trucks.find(t => t.truck_id === truckId);
+  const allIds = trucks.map(t => t.truck_id);
 
   if (!truck) {
-    return <div className="p-8 text-red-500 text-sm">Truck not found.</div>;
+    return (
+      <div className="p-8">
+        <button onClick={() => navigate("/overview")} className="flex items-center gap-1.5 text-xs text-gray-400 hover:text-gray-700 mb-4 font-medium">
+          <ArrowLeft size={13} /> Back to Overview
+        </button>
+        <p className="text-red-500 text-sm">Truck not found.</p>
+      </div>
+    );
   }
 
   const overdueService =
@@ -89,7 +81,6 @@ export default function TruckDetail() {
 
   return (
     <div className="p-8 max-w-5xl">
-      {/* Back */}
       <button
         onClick={() => navigate("/overview")}
         className="flex items-center gap-1.5 text-xs text-gray-400 hover:text-gray-700 transition-colors mb-6 font-medium"
@@ -98,36 +89,38 @@ export default function TruckDetail() {
       </button>
 
       {/* Header */}
-      <div className="flex flex-wrap items-start gap-3 mb-8">
-        <div className="flex-1 min-w-0">
+      <div className="flex flex-wrap items-start justify-between gap-4 mb-8">
+        <div>
           <div className="flex items-center gap-3 flex-wrap mb-1">
             <select
               value={truckId}
-              onChange={(e) => navigate(`/trucks/${e.target.value}`)}
+              onChange={e => navigate(`/trucks/${e.target.value}`)}
               className="text-2xl font-bold text-gray-900 bg-transparent border-none outline-none cursor-pointer appearance-none tracking-tight"
             >
-              {allIds.map((id) => <option key={id} value={id}>{id}</option>)}
+              {allIds.map(id => <option key={id} value={id}>{id}</option>)}
             </select>
             <TruckStatusBadge status={truck.status as TruckStatus} />
-            {truck.has_low_tire_pressure && (
-              <span className="flex items-center gap-1 text-xs text-red-600 font-semibold">
-                <AlertTriangle size={12} /> Low Tire
-              </span>
-            )}
-            {truck.has_low_oil && (
-              <span className="flex items-center gap-1 text-xs text-red-600 font-semibold">
-                <AlertTriangle size={12} /> Low Oil
-              </span>
-            )}
-            {overdueService && (
-              <span className="flex items-center gap-1 text-xs text-amber-600 font-semibold">
-                <AlertTriangle size={12} /> Overdue Service
-              </span>
-            )}
+            {truck.has_low_tire_pressure && <span className="flex items-center gap-1 text-xs text-red-600 font-semibold"><AlertTriangle size={12} /> Low Tire</span>}
+            {truck.has_low_oil && <span className="flex items-center gap-1 text-xs text-red-600 font-semibold"><AlertTriangle size={12} /> Low Oil</span>}
+            {overdueService && <span className="flex items-center gap-1 text-xs text-amber-600 font-semibold"><AlertTriangle size={12} /> Overdue Service</span>}
           </div>
-          <p className="text-sm text-gray-400 font-medium">
-            {truck.model} · {truck.year} · {truck.license_plate}
-          </p>
+          <p className="text-sm text-gray-400 font-medium">{truck.model} · {truck.year} · {truck.license_plate}</p>
+        </div>
+
+        {/* Edit / Delete */}
+        <div className="flex items-center gap-2">
+          <button
+            onClick={() => setEditOpen(true)}
+            className="flex items-center gap-2 px-3 py-2 text-xs font-medium text-gray-600 bg-white border border-gray-200 rounded-xl hover:border-gray-400 transition-all"
+          >
+            <Pencil size={13} /> Edit
+          </button>
+          <button
+            onClick={() => setDeleteOpen(true)}
+            className="flex items-center gap-2 px-3 py-2 text-xs font-medium text-red-600 bg-white border border-gray-200 rounded-xl hover:border-red-300 hover:bg-red-50 transition-all"
+          >
+            <Trash2 size={13} /> Remove
+          </button>
         </div>
       </div>
 
@@ -140,14 +133,10 @@ export default function TruckDetail() {
             </div>
             <h2 className="text-sm font-semibold text-gray-800">Real-time Telemetry</h2>
           </div>
-
           <div className="space-y-5">
             <OilBar pct={truck.oil_reserve_level_pct} />
-
             <div className="pt-4 border-t border-gray-100">
-              <p className="text-xs font-semibold text-gray-400 uppercase tracking-widest mb-4">
-                Tire Pressure
-              </p>
+              <p className="text-xs font-semibold text-gray-400 uppercase tracking-widest mb-4">Tire Pressure</p>
               <div className="grid grid-cols-2 gap-4">
                 <PsiBar label="Front Left"  psi={truck.tire_pressure_fl} />
                 <PsiBar label="Front Right" psi={truck.tire_pressure_fr} />
@@ -156,13 +145,12 @@ export default function TruckDetail() {
               </div>
             </div>
           </div>
-
           <div className="mt-5 pt-5 border-t border-gray-100 grid grid-cols-2 gap-4">
             {[
-              ["Current Mileage",     `${truck.current_mileage.toLocaleString()} mi`,         false],
-              ["Miles Since Service", `${truck.miles_since_service.toLocaleString()} mi`,    overdueService],
-              ["Last Maintenance",    fmt(truck.last_maintenance_date),                       false],
-              ["Last Oil Check",      fmt(truck.last_oil_check_date),                         false],
+              ["Current Mileage",     `${truck.current_mileage.toLocaleString()} mi`, false],
+              ["Miles Since Service", `${truck.miles_since_service.toLocaleString()} mi`, overdueService],
+              ["Last Maintenance",    fmt(truck.last_maintenance_date), false],
+              ["Last Oil Check",      fmt(truck.last_oil_check_date), false],
             ].map(([label, val, warn]) => (
               <div key={label as string}>
                 <p className="text-[11px] text-gray-400 font-medium">{label}</p>
@@ -182,7 +170,6 @@ export default function TruckDetail() {
             </div>
             <h2 className="text-sm font-semibold text-gray-800">Maintenance History</h2>
           </div>
-
           {truck.maintenance_events.length === 0 ? (
             <p className="text-sm text-gray-400">No records found.</p>
           ) : (
@@ -196,7 +183,7 @@ export default function TruckDetail() {
                     )}
                   </div>
                   <div className="pb-3 min-w-0">
-                    <div className="flex items-center gap-2 flex-wrap">
+                    <div className="flex items-center gap-2">
                       <span className="text-xs font-semibold text-gray-800">{evt.event_type}</span>
                       <span className="text-[10px] text-gray-400">{fmt(evt.event_date)}</span>
                     </div>
@@ -219,7 +206,6 @@ export default function TruckDetail() {
           </div>
           <h2 className="text-sm font-semibold text-gray-800">Fuel Log</h2>
         </div>
-
         {truck.fuel_logs.length === 0 ? (
           <p className="text-sm text-gray-400">No fuel records.</p>
         ) : (
@@ -227,16 +213,14 @@ export default function TruckDetail() {
             <table className="w-full text-xs">
               <thead>
                 <tr className="border-b border-gray-100">
-                  {["Date", "Station", "Location", "Gallons", "$/gal", "Total"].map((h, i) => (
-                    <th key={h} className={`pb-3 text-[11px] font-semibold text-gray-400 uppercase tracking-wide ${i >= 3 ? "text-right" : "text-left"}`}>
-                      {h}
-                    </th>
+                  {["Date","Station","Location","Gallons","$/gal","Total"].map((h, i) => (
+                    <th key={h} className={`pb-3 text-[11px] font-semibold text-gray-400 uppercase tracking-wide ${i >= 3 ? "text-right" : "text-left"}`}>{h}</th>
                   ))}
                 </tr>
               </thead>
               <tbody>
-                {truck.fuel_logs.slice(0, 20).map((log) => (
-                  <tr key={log.transaction_id} className="border-b border-gray-50 hover:bg-gray-50/80 transition-colors">
+                {truck.fuel_logs.slice(0, 20).map(log => (
+                  <tr key={log.transaction_id} className="border-b border-gray-50 hover:bg-gray-50/80">
                     <td className="py-2.5 text-gray-400">{fmt(log.date)}</td>
                     <td className="py-2.5 font-medium text-gray-800">{log.station_name}</td>
                     <td className="py-2.5 text-gray-400">{log.station_location}</td>
@@ -250,6 +234,25 @@ export default function TruckDetail() {
           </div>
         )}
       </div>
+
+      {/* Modals */}
+      {editOpen && (
+        <TruckFormModal
+          truck={truck}
+          existingIds={allIds}
+          onSave={(data: TruckFormData) => { updateTruck(truck.truck_id, data); setEditOpen(false); }}
+          onClose={() => setEditOpen(false)}
+        />
+      )}
+      {deleteOpen && (
+        <ConfirmModal
+          title="Remove Truck"
+          message={`Remove ${truck.truck_id} from the fleet? This cannot be undone.`}
+          confirmLabel="Remove"
+          onConfirm={() => { deleteTruck(truck.truck_id); navigate("/overview"); }}
+          onClose={() => setDeleteOpen(false)}
+        />
+      )}
     </div>
   );
 }

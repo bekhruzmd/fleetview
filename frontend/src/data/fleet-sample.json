@@ -1,0 +1,1850 @@
+{
+  "trucks": [
+    {
+      "truck_id": "TRK-001",
+      "license_plate": "TX-002QPT",
+      "model": "Freightliner Cascadia 126",
+      "year": 2021,
+      "status": "active",
+      "current_mileage": 337573.6,
+      "mileage_at_last_service": 331129.6,
+      "miles_since_service": 6444.0,
+      "last_maintenance_date": "2026-05-06",
+      "last_oil_check_date": "2026-04-04",
+      "oil_reserve_level_pct": 46.3,
+      "tire_pressure_fl": 76.9,
+      "tire_pressure_fr": 104.8,
+      "tire_pressure_rl": 99.5,
+      "tire_pressure_rr": 99.5,
+      "tire_pressure": {
+        "fl": 76.9,
+        "fr": 104.8,
+        "rl": 99.5,
+        "rr": 99.5
+      },
+      "has_low_tire_pressure": true,
+      "has_low_oil": false,
+      "fuel_logs": [
+        {
+          "transaction_id": "3457e908-02a2-4688-9153-c8854cd45161",
+          "truck_id": "TRK-001",
+          "date": "2026-05-11T17:24:14.428087",
+          "gallons_pumped": 149.3,
+          "price_per_gallon": 3.584,
+          "total_cost": 535.09,
+          "station_name": "Flying J",
+          "station_location": "Denver, CO"
+        },
+        {
+          "transaction_id": "2392a41a-151e-450a-8fbf-09f8334b9ebb",
+          "truck_id": "TRK-001",
+          "date": "2026-05-07T14:43:36.278861",
+          "gallons_pumped": 134.9,
+          "price_per_gallon": 3.62,
+          "total_cost": 488.34,
+          "station_name": "Flying J",
+          "station_location": "Nashville, TN"
+        },
+        {
+          "transaction_id": "39bd80b6-419f-40f7-badb-f998fef9ca5d",
+          "truck_id": "TRK-001",
+          "date": "2026-05-02T08:05:34.355988",
+          "gallons_pumped": 108.5,
+          "price_per_gallon": 4.017,
+          "total_cost": 435.84,
+          "station_name": "Casey's General Store",
+          "station_location": "Des Moines, IA"
+        },
+        {
+          "transaction_id": "52ccc7f3-91c2-4919-b5f5-a5c5be1a9644",
+          "truck_id": "TRK-001",
+          "date": "2026-04-25T05:10:33.778623",
+          "gallons_pumped": 113.9,
+          "price_per_gallon": 3.858,
+          "total_cost": 439.43,
+          "station_name": "Love's Travel Stop",
+          "station_location": "Dallas, TX"
+        },
+        {
+          "transaction_id": "e5f1999f-6151-4547-87f5-f3fe7123aec9",
+          "truck_id": "TRK-001",
+          "date": "2026-04-08T01:17:10.361340",
+          "gallons_pumped": 123.5,
+          "price_per_gallon": 4.012,
+          "total_cost": 495.48,
+          "station_name": "Love's Travel Stop",
+          "station_location": "Kansas City, MO"
+        },
+        {
+          "transaction_id": "babf207f-63f7-4d7a-9e7c-6fd85ccd58b6",
+          "truck_id": "TRK-001",
+          "date": "2026-04-06T22:03:13.830372",
+          "gallons_pumped": 112.8,
+          "price_per_gallon": 3.514,
+          "total_cost": 396.38,
+          "station_name": "Flying J",
+          "station_location": "Denver, CO"
+        },
+        {
+          "transaction_id": "2af1625a-0987-45e1-ba98-f2738dbd8707",
+          "truck_id": "TRK-001",
+          "date": "2026-02-06T00:09:56.667451",
+          "gallons_pumped": 73.7,
+          "price_per_gallon": 4.096,
+          "total_cost": 301.88,
+          "station_name": "Casey's General Store",
+          "station_location": "Des Moines, IA"
+        },
+        {
+          "transaction_id": "c7620029-ef75-4cf9-b796-5ce8f4196f64",
+          "truck_id": "TRK-001",
+          "date": "2026-01-18T05:12:46.749920",
+          "gallons_pumped": 93.9,
+          "price_per_gallon": 3.786,
+          "total_cost": 355.51,
+          "station_name": "TA Travel Center",
+          "station_location": "Houston, TX"
+        },
+        {
+          "transaction_id": "03131c26-ef42-4ff7-ba9d-aab403b7a17f",
+          "truck_id": "TRK-001",
+          "date": "2026-01-16T01:39:50.810212",
+          "gallons_pumped": 63.9,
+          "price_per_gallon": 3.801,
+          "total_cost": 242.88,
+          "station_name": "Love's Travel Stop",
+          "station_location": "Oklahoma City, OK"
+        },
+        {
+          "transaction_id": "81142ea4-8ad3-40e6-9c64-26ad82ba1f78",
+          "truck_id": "TRK-001",
+          "date": "2026-01-14T00:08:40.675162",
+          "gallons_pumped": 84.0,
+          "price_per_gallon": 3.828,
+          "total_cost": 321.55,
+          "station_name": "Love's Travel Stop",
+          "station_location": "Oklahoma City, OK"
+        },
+        {
+          "transaction_id": "5478fe39-f5eb-40d4-aa83-72cd9d600e23",
+          "truck_id": "TRK-001",
+          "date": "2026-01-01T01:43:02.889769",
+          "gallons_pumped": 84.9,
+          "price_per_gallon": 4.199,
+          "total_cost": 356.5,
+          "station_name": "Pilot Travel Center",
+          "station_location": "Phoenix, AZ"
+        },
+        {
+          "transaction_id": "97b0536c-2736-48d0-84b1-076293dfc621",
+          "truck_id": "TRK-001",
+          "date": "2025-12-23T16:44:42.417470",
+          "gallons_pumped": 94.3,
+          "price_per_gallon": 4.093,
+          "total_cost": 385.97,
+          "station_name": "Pilot Travel Center",
+          "station_location": "Phoenix, AZ"
+        },
+        {
+          "transaction_id": "40115006-2562-4cc9-917e-e5b6eea7c200",
+          "truck_id": "TRK-001",
+          "date": "2025-12-12T08:56:37.943522",
+          "gallons_pumped": 81.9,
+          "price_per_gallon": 3.957,
+          "total_cost": 324.08,
+          "station_name": "Love's Travel Stop",
+          "station_location": "Oklahoma City, OK"
+        },
+        {
+          "transaction_id": "bfa43b2f-9071-4036-bd33-7d2dd635fc51",
+          "truck_id": "TRK-001",
+          "date": "2025-12-12T06:47:16.218197",
+          "gallons_pumped": 81.5,
+          "price_per_gallon": 3.926,
+          "total_cost": 319.97,
+          "station_name": "TA Travel Center",
+          "station_location": "Houston, TX"
+        }
+      ],
+      "maintenance_events": [
+        {
+          "event_id": "13d46c24-1f41-449c-843b-e74c816ae002",
+          "truck_id": "TRK-001",
+          "event_date": "2026-05-06",
+          "event_type": "Tire Rotation",
+          "mileage_at_event": 328058.6,
+          "notes": null
+        },
+        {
+          "event_id": "0e438b8a-2e4f-4f7a-b9de-2bc23be7999e",
+          "truck_id": "TRK-001",
+          "event_date": "2026-01-11",
+          "event_type": "Pre-Trip Inspection",
+          "mileage_at_event": 309622.2,
+          "notes": null
+        }
+      ]
+    },
+    {
+      "truck_id": "TRK-002",
+      "license_plate": "CA-271KJJ",
+      "model": "Freightliner Cascadia 126",
+      "year": 2022,
+      "status": "active",
+      "current_mileage": 362023.4,
+      "mileage_at_last_service": 355834.6,
+      "miles_since_service": 6188.8,
+      "last_maintenance_date": "2026-05-12",
+      "last_oil_check_date": "2026-05-07",
+      "oil_reserve_level_pct": 66.0,
+      "tire_pressure_fl": 106.5,
+      "tire_pressure_fr": 106.5,
+      "tire_pressure_rl": 72.2,
+      "tire_pressure_rr": 100.1,
+      "tire_pressure": {
+        "fl": 106.5,
+        "fr": 106.5,
+        "rl": 72.2,
+        "rr": 100.1
+      },
+      "has_low_tire_pressure": true,
+      "has_low_oil": false,
+      "fuel_logs": [
+        {
+          "transaction_id": "f063a289-d39f-41b9-a7ee-a0f01d7a9bf6",
+          "truck_id": "TRK-002",
+          "date": "2026-05-15T22:14:36.381003",
+          "gallons_pumped": 116.8,
+          "price_per_gallon": 3.829,
+          "total_cost": 447.23,
+          "station_name": "Love's Travel Stop",
+          "station_location": "Dallas, TX"
+        },
+        {
+          "transaction_id": "fa9c32bc-720e-4bd6-8c08-f472e944b910",
+          "truck_id": "TRK-002",
+          "date": "2026-03-24T23:43:31.747819",
+          "gallons_pumped": 73.1,
+          "price_per_gallon": 3.516,
+          "total_cost": 257.02,
+          "station_name": "Flying J",
+          "station_location": "Denver, CO"
+        },
+        {
+          "transaction_id": "f0a5a49a-121e-443d-90f2-f788ce710aa5",
+          "truck_id": "TRK-002",
+          "date": "2026-03-11T01:47:44.274219",
+          "gallons_pumped": 125.0,
+          "price_per_gallon": 3.637,
+          "total_cost": 454.62,
+          "station_name": "Flying J",
+          "station_location": "Nashville, TN"
+        },
+        {
+          "transaction_id": "28e60b2b-7179-45e3-8741-d926f246f8be",
+          "truck_id": "TRK-002",
+          "date": "2026-02-17T16:17:44.992464",
+          "gallons_pumped": 80.9,
+          "price_per_gallon": 3.769,
+          "total_cost": 304.91,
+          "station_name": "Pilot Travel Center",
+          "station_location": "Chicago, IL"
+        },
+        {
+          "transaction_id": "db59eae2-21c9-4183-bbed-962478dc7512",
+          "truck_id": "TRK-002",
+          "date": "2026-01-31T23:00:54.461020",
+          "gallons_pumped": 76.2,
+          "price_per_gallon": 3.927,
+          "total_cost": 299.24,
+          "station_name": "Love's Travel Stop",
+          "station_location": "Dallas, TX"
+        },
+        {
+          "transaction_id": "937ba5c9-a257-4981-b6e1-dc626bd01caa",
+          "truck_id": "TRK-002",
+          "date": "2026-01-30T02:39:24.233913",
+          "gallons_pumped": 118.5,
+          "price_per_gallon": 3.758,
+          "total_cost": 445.32,
+          "station_name": "TA Travel Center",
+          "station_location": "Atlanta, GA"
+        },
+        {
+          "transaction_id": "549bc263-f401-438d-b50b-d0981291bce6",
+          "truck_id": "TRK-002",
+          "date": "2026-01-28T05:09:04.121986",
+          "gallons_pumped": 69.0,
+          "price_per_gallon": 3.698,
+          "total_cost": 255.16,
+          "station_name": "Flying J",
+          "station_location": "Nashville, TN"
+        },
+        {
+          "transaction_id": "127f9177-f146-4df2-952e-0e00c9593018",
+          "truck_id": "TRK-002",
+          "date": "2026-01-20T22:44:00.451732",
+          "gallons_pumped": 99.1,
+          "price_per_gallon": 3.929,
+          "total_cost": 389.36,
+          "station_name": "TA Travel Center",
+          "station_location": "Atlanta, GA"
+        },
+        {
+          "transaction_id": "8f162b80-95d8-434b-a1b0-067c260a1502",
+          "truck_id": "TRK-002",
+          "date": "2026-01-01T20:46:30.120601",
+          "gallons_pumped": 94.2,
+          "price_per_gallon": 3.922,
+          "total_cost": 369.45,
+          "station_name": "TA Travel Center",
+          "station_location": "Houston, TX"
+        },
+        {
+          "transaction_id": "a9386fc5-7e01-4f50-adfb-93660e407d33",
+          "truck_id": "TRK-002",
+          "date": "2025-12-30T22:00:12.785191",
+          "gallons_pumped": 115.8,
+          "price_per_gallon": 3.591,
+          "total_cost": 415.84,
+          "station_name": "Pilot Travel Center",
+          "station_location": "Memphis, TN"
+        },
+        {
+          "transaction_id": "dce714c6-fdbd-4e16-b364-45202a710290",
+          "truck_id": "TRK-002",
+          "date": "2025-12-28T02:28:42.515849",
+          "gallons_pumped": 103.9,
+          "price_per_gallon": 3.863,
+          "total_cost": 401.37,
+          "station_name": "TA Travel Center",
+          "station_location": "Houston, TX"
+        },
+        {
+          "transaction_id": "11dbde2e-c591-4c31-b276-9d751c17772f",
+          "truck_id": "TRK-002",
+          "date": "2025-12-25T09:26:59.835436",
+          "gallons_pumped": 64.1,
+          "price_per_gallon": 3.75,
+          "total_cost": 240.37,
+          "station_name": "Pilot Travel Center",
+          "station_location": "Memphis, TN"
+        },
+        {
+          "transaction_id": "982bb96b-76de-438d-b1cb-13bf49fa1c89",
+          "truck_id": "TRK-002",
+          "date": "2025-12-14T02:47:41.281916",
+          "gallons_pumped": 66.7,
+          "price_per_gallon": 3.966,
+          "total_cost": 264.53,
+          "station_name": "Love's Travel Stop",
+          "station_location": "Oklahoma City, OK"
+        }
+      ],
+      "maintenance_events": [
+        {
+          "event_id": "1122949b-aecc-49dc-b7b3-9e0802492526",
+          "truck_id": "TRK-002",
+          "event_date": "2026-05-12",
+          "event_type": "Full Service",
+          "mileage_at_event": 348508.6,
+          "notes": null
+        },
+        {
+          "event_id": "666f5238-6622-473b-9024-e16e904fb164",
+          "truck_id": "TRK-002",
+          "event_date": "2026-02-12",
+          "event_type": "Tire Rotation",
+          "mileage_at_event": 329721.7,
+          "notes": null
+        },
+        {
+          "event_id": "47bbc5dd-86d2-406d-9756-5fc50dd8bc2b",
+          "truck_id": "TRK-002",
+          "event_date": "2025-12-23",
+          "event_type": "Full Service",
+          "mileage_at_event": 313590.3,
+          "notes": null
+        },
+        {
+          "event_id": "02157aee-67cb-4411-9945-963bf4cda9a8",
+          "truck_id": "TRK-002",
+          "event_date": "2025-09-08",
+          "event_type": "Oil Check",
+          "mileage_at_event": 300289.6,
+          "notes": null
+        }
+      ]
+    },
+    {
+      "truck_id": "TRK-003",
+      "license_plate": "FL-702GBF",
+      "model": "Kenworth T680",
+      "year": 2020,
+      "status": "active",
+      "current_mileage": 189485.7,
+      "mileage_at_last_service": 184173.5,
+      "miles_since_service": 5312.2,
+      "last_maintenance_date": "2026-04-18",
+      "last_oil_check_date": "2026-05-12",
+      "oil_reserve_level_pct": 47.2,
+      "tire_pressure_fl": 106.6,
+      "tire_pressure_fr": 106.6,
+      "tire_pressure_rl": 76.7,
+      "tire_pressure_rr": 98.4,
+      "tire_pressure": {
+        "fl": 106.6,
+        "fr": 106.6,
+        "rl": 76.7,
+        "rr": 98.4
+      },
+      "has_low_tire_pressure": true,
+      "has_low_oil": false,
+      "fuel_logs": [
+        {
+          "transaction_id": "0f594d94-e3fc-438a-bd3c-1b48be583aa2",
+          "truck_id": "TRK-003",
+          "date": "2026-04-18T12:27:26.727586",
+          "gallons_pumped": 132.2,
+          "price_per_gallon": 3.872,
+          "total_cost": 511.88,
+          "station_name": "TA Travel Center",
+          "station_location": "Atlanta, GA"
+        },
+        {
+          "transaction_id": "43272169-063c-4022-9708-4b274bda814d",
+          "truck_id": "TRK-003",
+          "date": "2026-03-27T16:19:59.468709",
+          "gallons_pumped": 86.6,
+          "price_per_gallon": 3.739,
+          "total_cost": 323.8,
+          "station_name": "Pilot Travel Center",
+          "station_location": "Chicago, IL"
+        },
+        {
+          "transaction_id": "4c5165ab-aad5-41d3-a8a1-e4c4a47fea8a",
+          "truck_id": "TRK-003",
+          "date": "2026-03-23T07:38:48.847110",
+          "gallons_pumped": 103.5,
+          "price_per_gallon": 3.722,
+          "total_cost": 385.23,
+          "station_name": "TA Travel Center",
+          "station_location": "Atlanta, GA"
+        },
+        {
+          "transaction_id": "d588f0ae-58b5-49cc-b476-1ed6d01cecd8",
+          "truck_id": "TRK-003",
+          "date": "2026-02-11T06:47:37.633869",
+          "gallons_pumped": 121.0,
+          "price_per_gallon": 3.806,
+          "total_cost": 460.53,
+          "station_name": "Pilot Travel Center",
+          "station_location": "Chicago, IL"
+        },
+        {
+          "transaction_id": "de30a128-affa-4f6f-99b9-ddaee6079b3d",
+          "truck_id": "TRK-003",
+          "date": "2026-02-06T23:15:55.590620",
+          "gallons_pumped": 87.8,
+          "price_per_gallon": 3.735,
+          "total_cost": 327.93,
+          "station_name": "Flying J",
+          "station_location": "Nashville, TN"
+        },
+        {
+          "transaction_id": "23c88d45-6c03-4882-be0c-033c0c3ce255",
+          "truck_id": "TRK-003",
+          "date": "2026-02-01T02:51:37.856414",
+          "gallons_pumped": 72.3,
+          "price_per_gallon": 4.17,
+          "total_cost": 301.49,
+          "station_name": "Pilot Travel Center",
+          "station_location": "Phoenix, AZ"
+        },
+        {
+          "transaction_id": "b5df9f2a-f927-48a9-810b-04b55743450e",
+          "truck_id": "TRK-003",
+          "date": "2026-01-30T12:23:01.212300",
+          "gallons_pumped": 101.1,
+          "price_per_gallon": 4.14,
+          "total_cost": 418.55,
+          "station_name": "Casey's General Store",
+          "station_location": "Des Moines, IA"
+        },
+        {
+          "transaction_id": "5758322f-ebb3-411e-8482-c5a3c2312629",
+          "truck_id": "TRK-003",
+          "date": "2026-01-21T05:13:07.376800",
+          "gallons_pumped": 135.0,
+          "price_per_gallon": 3.677,
+          "total_cost": 496.39,
+          "station_name": "Flying J",
+          "station_location": "Denver, CO"
+        },
+        {
+          "transaction_id": "7a24465e-b5f4-4d8a-bb29-2ac760c0a667",
+          "truck_id": "TRK-003",
+          "date": "2025-12-31T21:29:05.513854",
+          "gallons_pumped": 130.0,
+          "price_per_gallon": 3.672,
+          "total_cost": 477.36,
+          "station_name": "TA Travel Center",
+          "station_location": "Atlanta, GA"
+        },
+        {
+          "transaction_id": "f7aba470-e9ae-4989-8d4e-bda288dc58dd",
+          "truck_id": "TRK-003",
+          "date": "2025-12-12T18:18:03.151874",
+          "gallons_pumped": 119.2,
+          "price_per_gallon": 4.047,
+          "total_cost": 482.4,
+          "station_name": "Pilot Travel Center",
+          "station_location": "Phoenix, AZ"
+        }
+      ],
+      "maintenance_events": [
+        {
+          "event_id": "ff3fa468-7f3e-4c78-87ce-bb8bd6702da9",
+          "truck_id": "TRK-003",
+          "event_date": "2026-04-18",
+          "event_type": "Filter Replacement",
+          "mileage_at_event": 181085.3,
+          "notes": null
+        },
+        {
+          "event_id": "5c96f116-30c9-4aca-b9fa-8148fb6fc801",
+          "truck_id": "TRK-003",
+          "event_date": "2025-12-21",
+          "event_type": "Tire Rotation",
+          "mileage_at_event": 171508.4,
+          "notes": null
+        },
+        {
+          "event_id": "853dc3cc-9014-4d77-a5c4-6cb2fea12971",
+          "truck_id": "TRK-003",
+          "event_date": "2025-10-28",
+          "event_type": "Oil Change",
+          "mileage_at_event": 159587.8,
+          "notes": null
+        },
+        {
+          "event_id": "a6757f2c-b595-4714-adf3-a289a51fe198",
+          "truck_id": "TRK-003",
+          "event_date": "2025-05-23",
+          "event_type": "Oil Check",
+          "mileage_at_event": 149178.2,
+          "notes": null
+        },
+        {
+          "event_id": "58eec111-f28c-48aa-aa57-8d73cc7cfa4a",
+          "truck_id": "TRK-003",
+          "event_date": "2025-05-21",
+          "event_type": "Oil Check",
+          "mileage_at_event": 130660.7,
+          "notes": null
+        }
+      ]
+    },
+    {
+      "truck_id": "TRK-004",
+      "license_plate": "GA-606NFM",
+      "model": "Kenworth T680",
+      "year": 2022,
+      "status": "active",
+      "current_mileage": 124895.6,
+      "mileage_at_last_service": 121638.6,
+      "miles_since_service": 3257.0,
+      "last_maintenance_date": "2026-04-19",
+      "last_oil_check_date": "2026-04-25",
+      "oil_reserve_level_pct": 58.9,
+      "tire_pressure_fl": 108.4,
+      "tire_pressure_fr": 108.4,
+      "tire_pressure_rl": 78.5,
+      "tire_pressure_rr": 101.0,
+      "tire_pressure": {
+        "fl": 108.4,
+        "fr": 108.4,
+        "rl": 78.5,
+        "rr": 101.0
+      },
+      "has_low_tire_pressure": true,
+      "has_low_oil": false,
+      "fuel_logs": [
+        {
+          "transaction_id": "0b691363-b00e-46d9-b76f-7f29f1636d8f",
+          "truck_id": "TRK-004",
+          "date": "2026-05-19T20:06:29.561969",
+          "gallons_pumped": 63.3,
+          "price_per_gallon": 3.77,
+          "total_cost": 238.64,
+          "station_name": "Love's Travel Stop",
+          "station_location": "Oklahoma City, OK"
+        },
+        {
+          "transaction_id": "c32afb07-2a45-4c9e-9799-5405703384e9",
+          "truck_id": "TRK-004",
+          "date": "2026-05-14T18:15:40.459220",
+          "gallons_pumped": 127.9,
+          "price_per_gallon": 3.622,
+          "total_cost": 463.25,
+          "station_name": "Flying J",
+          "station_location": "Nashville, TN"
+        },
+        {
+          "transaction_id": "1d3b20c6-4367-4c39-8975-6d221690c186",
+          "truck_id": "TRK-004",
+          "date": "2026-04-17T17:24:45.024957",
+          "gallons_pumped": 108.4,
+          "price_per_gallon": 3.8,
+          "total_cost": 411.92,
+          "station_name": "Love's Travel Stop",
+          "station_location": "Kansas City, MO"
+        },
+        {
+          "transaction_id": "61c5f6c6-aaea-49aa-aabe-cd2bc9862abc",
+          "truck_id": "TRK-004",
+          "date": "2026-04-13T23:13:29.045397",
+          "gallons_pumped": 134.2,
+          "price_per_gallon": 3.886,
+          "total_cost": 521.5,
+          "station_name": "TA Travel Center",
+          "station_location": "Atlanta, GA"
+        },
+        {
+          "transaction_id": "2d9d2ea5-3668-483b-a9d7-904b6313d93d",
+          "truck_id": "TRK-004",
+          "date": "2026-04-07T11:56:37.044977",
+          "gallons_pumped": 138.3,
+          "price_per_gallon": 4.022,
+          "total_cost": 556.24,
+          "station_name": "Love's Travel Stop",
+          "station_location": "Kansas City, MO"
+        },
+        {
+          "transaction_id": "ad4eb9d6-96d7-47ac-8585-e2d789d7627a",
+          "truck_id": "TRK-004",
+          "date": "2026-03-26T01:10:21.286556",
+          "gallons_pumped": 127.4,
+          "price_per_gallon": 3.852,
+          "total_cost": 490.74,
+          "station_name": "Love's Travel Stop",
+          "station_location": "Dallas, TX"
+        },
+        {
+          "transaction_id": "36da2779-2823-462e-ac93-4a1aa31229e7",
+          "truck_id": "TRK-004",
+          "date": "2026-03-08T14:36:40.103658",
+          "gallons_pumped": 115.8,
+          "price_per_gallon": 3.675,
+          "total_cost": 425.56,
+          "station_name": "Flying J",
+          "station_location": "Nashville, TN"
+        },
+        {
+          "transaction_id": "f666e390-e6d0-49a3-8390-6cef5af82444",
+          "truck_id": "TRK-004",
+          "date": "2026-02-13T02:45:52.797974",
+          "gallons_pumped": 118.3,
+          "price_per_gallon": 3.905,
+          "total_cost": 461.96,
+          "station_name": "Love's Travel Stop",
+          "station_location": "Dallas, TX"
+        },
+        {
+          "transaction_id": "d769083c-950a-4f50-b0de-74bd3cceb5d8",
+          "truck_id": "TRK-004",
+          "date": "2026-02-02T21:02:27.962098",
+          "gallons_pumped": 126.9,
+          "price_per_gallon": 3.858,
+          "total_cost": 489.58,
+          "station_name": "Love's Travel Stop",
+          "station_location": "Oklahoma City, OK"
+        },
+        {
+          "transaction_id": "73a94a2e-30c9-42cb-bcf3-487f8157853d",
+          "truck_id": "TRK-004",
+          "date": "2026-01-24T18:27:55.634834",
+          "gallons_pumped": 148.2,
+          "price_per_gallon": 3.864,
+          "total_cost": 572.64,
+          "station_name": "Pilot Travel Center",
+          "station_location": "Chicago, IL"
+        },
+        {
+          "transaction_id": "5c4e1977-04df-480e-9dc6-106cd2ae887f",
+          "truck_id": "TRK-004",
+          "date": "2026-01-21T17:01:43.272489",
+          "gallons_pumped": 73.9,
+          "price_per_gallon": 3.929,
+          "total_cost": 290.35,
+          "station_name": "Love's Travel Stop",
+          "station_location": "Dallas, TX"
+        },
+        {
+          "transaction_id": "749fcf08-2e26-4262-b28b-24b84fa26c7e",
+          "truck_id": "TRK-004",
+          "date": "2026-01-13T12:05:05.246256",
+          "gallons_pumped": 61.3,
+          "price_per_gallon": 3.915,
+          "total_cost": 239.99,
+          "station_name": "Love's Travel Stop",
+          "station_location": "Dallas, TX"
+        },
+        {
+          "transaction_id": "09437c24-b076-4ac8-8a2f-5321466e1988",
+          "truck_id": "TRK-004",
+          "date": "2026-01-08T02:59:07.646859",
+          "gallons_pumped": 144.6,
+          "price_per_gallon": 3.822,
+          "total_cost": 552.66,
+          "station_name": "TA Travel Center",
+          "station_location": "Atlanta, GA"
+        },
+        {
+          "transaction_id": "95a278b9-c31a-49f6-b159-3c4afb901fdc",
+          "truck_id": "TRK-004",
+          "date": "2025-12-24T09:11:24.452641",
+          "gallons_pumped": 87.2,
+          "price_per_gallon": 4.104,
+          "total_cost": 357.87,
+          "station_name": "Casey's General Store",
+          "station_location": "Des Moines, IA"
+        }
+      ],
+      "maintenance_events": [
+        {
+          "event_id": "65a9c8a4-d191-4b09-9c25-f183bf3fbc6e",
+          "truck_id": "TRK-004",
+          "event_date": "2026-04-19",
+          "event_type": "Brake Inspection",
+          "mileage_at_event": 109036.5,
+          "notes": null
+        },
+        {
+          "event_id": "6e291341-8fd7-4fa5-9b03-cc9a042772c4",
+          "truck_id": "TRK-004",
+          "event_date": "2025-12-20",
+          "event_type": "Tire Rotation",
+          "mileage_at_event": 93648.7,
+          "notes": null
+        },
+        {
+          "event_id": "852f62b0-d429-4d17-b707-07639c36a727",
+          "truck_id": "TRK-004",
+          "event_date": "2025-11-04",
+          "event_type": "Oil Change",
+          "mileage_at_event": 85256.1,
+          "notes": null
+        },
+        {
+          "event_id": "e4ab9d25-9809-4b6a-a60d-1b2f12da2b76",
+          "truck_id": "TRK-004",
+          "event_date": "2025-07-29",
+          "event_type": "Filter Replacement",
+          "mileage_at_event": 53670.1,
+          "notes": null
+        },
+        {
+          "event_id": "a8b2b1e7-7f29-44a2-bc36-4823881c86fe",
+          "truck_id": "TRK-004",
+          "event_date": "2025-04-24",
+          "event_type": "Oil Change",
+          "mileage_at_event": 71935.5,
+          "notes": null
+        }
+      ]
+    },
+    {
+      "truck_id": "TRK-005",
+      "license_plate": "IL-409PTF",
+      "model": "Peterbilt 579",
+      "year": 2021,
+      "status": "active",
+      "current_mileage": 191629.4,
+      "mileage_at_last_service": 188255.1,
+      "miles_since_service": 3374.3,
+      "last_maintenance_date": "2026-04-22",
+      "last_oil_check_date": "2026-05-14",
+      "oil_reserve_level_pct": 91.3,
+      "tire_pressure_fl": 80.1,
+      "tire_pressure_fr": 108.9,
+      "tire_pressure_rl": 99.4,
+      "tire_pressure_rr": 99.4,
+      "tire_pressure": {
+        "fl": 80.1,
+        "fr": 108.9,
+        "rl": 99.4,
+        "rr": 99.4
+      },
+      "has_low_tire_pressure": true,
+      "has_low_oil": false,
+      "fuel_logs": [
+        {
+          "transaction_id": "d2e5b854-28b6-4a20-880b-5e99e8dcdce4",
+          "truck_id": "TRK-005",
+          "date": "2026-05-24T20:22:53.728315",
+          "gallons_pumped": 83.9,
+          "price_per_gallon": 3.793,
+          "total_cost": 318.23,
+          "station_name": "Pilot Travel Center",
+          "station_location": "Chicago, IL"
+        },
+        {
+          "transaction_id": "a88dfded-02a6-498c-a9fd-bd332a9ebb08",
+          "truck_id": "TRK-005",
+          "date": "2026-05-23T03:42:19.402522",
+          "gallons_pumped": 61.3,
+          "price_per_gallon": 3.672,
+          "total_cost": 225.09,
+          "station_name": "Flying J",
+          "station_location": "Nashville, TN"
+        },
+        {
+          "transaction_id": "6a41900d-115c-4070-ba16-f6a77dc3da5e",
+          "truck_id": "TRK-005",
+          "date": "2026-05-06T19:37:59.885962",
+          "gallons_pumped": 136.3,
+          "price_per_gallon": 3.719,
+          "total_cost": 506.9,
+          "station_name": "TA Travel Center",
+          "station_location": "Atlanta, GA"
+        },
+        {
+          "transaction_id": "c21dd8e1-1644-4857-8f42-4b1b5f365cc8",
+          "truck_id": "TRK-005",
+          "date": "2026-04-21T13:43:57.294349",
+          "gallons_pumped": 117.6,
+          "price_per_gallon": 3.794,
+          "total_cost": 446.17,
+          "station_name": "Love's Travel Stop",
+          "station_location": "Kansas City, MO"
+        },
+        {
+          "transaction_id": "d3db2c99-807f-46c6-ae9a-98ea35c2c1ca",
+          "truck_id": "TRK-005",
+          "date": "2026-03-31T23:51:49.645946",
+          "gallons_pumped": 149.0,
+          "price_per_gallon": 3.453,
+          "total_cost": 514.5,
+          "station_name": "Flying J",
+          "station_location": "Denver, CO"
+        },
+        {
+          "transaction_id": "5f29a609-c703-467d-bb6c-5eb13cc14e4c",
+          "truck_id": "TRK-005",
+          "date": "2026-02-27T08:27:47.220207",
+          "gallons_pumped": 127.1,
+          "price_per_gallon": 3.763,
+          "total_cost": 478.28,
+          "station_name": "Pilot Travel Center",
+          "station_location": "Memphis, TN"
+        },
+        {
+          "transaction_id": "83ac7dd7-533e-473e-b048-fe8908de9e8f",
+          "truck_id": "TRK-005",
+          "date": "2026-02-24T22:58:57.217433",
+          "gallons_pumped": 131.9,
+          "price_per_gallon": 3.827,
+          "total_cost": 504.78,
+          "station_name": "Pilot Travel Center",
+          "station_location": "Memphis, TN"
+        },
+        {
+          "transaction_id": "80f8c0b8-4a25-4414-b505-2b38a9a82400",
+          "truck_id": "TRK-005",
+          "date": "2026-02-15T12:07:32.689292",
+          "gallons_pumped": 85.0,
+          "price_per_gallon": 3.775,
+          "total_cost": 320.88,
+          "station_name": "Pilot Travel Center",
+          "station_location": "Memphis, TN"
+        },
+        {
+          "transaction_id": "94e664ee-26ee-4a38-be6c-2cce45a67f23",
+          "truck_id": "TRK-005",
+          "date": "2026-02-07T05:25:24.876555",
+          "gallons_pumped": 65.4,
+          "price_per_gallon": 4.054,
+          "total_cost": 265.13,
+          "station_name": "Love's Travel Stop",
+          "station_location": "Dallas, TX"
+        },
+        {
+          "transaction_id": "513be2bd-ec71-4f14-ae9d-1bf09b889f01",
+          "truck_id": "TRK-005",
+          "date": "2026-01-06T20:52:48.277600",
+          "gallons_pumped": 109.9,
+          "price_per_gallon": 3.913,
+          "total_cost": 430.04,
+          "station_name": "Speedway",
+          "station_location": "Columbus, OH"
+        },
+        {
+          "transaction_id": "b9d0165d-9775-4a80-8981-71ebf394b73d",
+          "truck_id": "TRK-005",
+          "date": "2025-12-31T02:39:28.954130",
+          "gallons_pumped": 89.6,
+          "price_per_gallon": 3.916,
+          "total_cost": 350.87,
+          "station_name": "Speedway",
+          "station_location": "Columbus, OH"
+        }
+      ],
+      "maintenance_events": [
+        {
+          "event_id": "cf5eee49-1811-436a-8ecb-2e518bdf2aaf",
+          "truck_id": "TRK-005",
+          "event_date": "2026-04-22",
+          "event_type": "Oil Check",
+          "mileage_at_event": 178250.1,
+          "notes": null
+        },
+        {
+          "event_id": "466adbd5-b1a7-4b66-9831-cff48bb681a0",
+          "truck_id": "TRK-005",
+          "event_date": "2026-01-24",
+          "event_type": "Oil Check",
+          "mileage_at_event": 163126.1,
+          "notes": null
+        },
+        {
+          "event_id": "f1f8eccb-08e4-4b35-a266-d157f7220856",
+          "truck_id": "TRK-005",
+          "event_date": "2025-10-06",
+          "event_type": "Full Service",
+          "mileage_at_event": 152467.5,
+          "notes": null
+        },
+        {
+          "event_id": "96c2e739-7325-4501-9e97-dc107d123874",
+          "truck_id": "TRK-005",
+          "event_date": "2025-06-10",
+          "event_type": "Brake Inspection",
+          "mileage_at_event": 119833.8,
+          "notes": null
+        },
+        {
+          "event_id": "44933ce6-9f51-4604-840d-398dcc557dca",
+          "truck_id": "TRK-005",
+          "event_date": "2025-05-03",
+          "event_type": "Pre-Trip Inspection",
+          "mileage_at_event": 135740.6,
+          "notes": null
+        }
+      ]
+    },
+    {
+      "truck_id": "TRK-006",
+      "license_plate": "OH-745JZD",
+      "model": "Peterbilt 579",
+      "year": 2023,
+      "status": "active",
+      "current_mileage": 282196.3,
+      "mileage_at_last_service": 275726.4,
+      "miles_since_service": 6469.9,
+      "last_maintenance_date": "2026-05-04",
+      "last_oil_check_date": "2026-05-02",
+      "oil_reserve_level_pct": 9.4,
+      "tire_pressure_fl": 108.4,
+      "tire_pressure_fr": 108.4,
+      "tire_pressure_rl": 98.6,
+      "tire_pressure_rr": 98.6,
+      "tire_pressure": {
+        "fl": 108.4,
+        "fr": 108.4,
+        "rl": 98.6,
+        "rr": 98.6
+      },
+      "has_low_tire_pressure": false,
+      "has_low_oil": true,
+      "fuel_logs": [
+        {
+          "transaction_id": "a06c94ec-9943-4964-b401-92dfb3e71ee3",
+          "truck_id": "TRK-006",
+          "date": "2026-05-08T03:08:33.332346",
+          "gallons_pumped": 118.9,
+          "price_per_gallon": 3.706,
+          "total_cost": 440.64,
+          "station_name": "Flying J",
+          "station_location": "Nashville, TN"
+        },
+        {
+          "transaction_id": "de8e5a90-d650-4a80-8d02-ff06c83287ad",
+          "truck_id": "TRK-006",
+          "date": "2026-05-02T09:09:25.330216",
+          "gallons_pumped": 71.4,
+          "price_per_gallon": 3.584,
+          "total_cost": 255.9,
+          "station_name": "Flying J",
+          "station_location": "Nashville, TN"
+        },
+        {
+          "transaction_id": "4b9b8da9-5f57-43fd-ab2b-d2618b86f5c0",
+          "truck_id": "TRK-006",
+          "date": "2026-03-11T14:51:52.992954",
+          "gallons_pumped": 114.5,
+          "price_per_gallon": 3.998,
+          "total_cost": 457.77,
+          "station_name": "Speedway",
+          "station_location": "Columbus, OH"
+        },
+        {
+          "transaction_id": "3dea75d2-8390-4b63-92e0-40e191cb40c8",
+          "truck_id": "TRK-006",
+          "date": "2026-02-23T13:51:54.234904",
+          "gallons_pumped": 89.3,
+          "price_per_gallon": 4.025,
+          "total_cost": 359.43,
+          "station_name": "Speedway",
+          "station_location": "Columbus, OH"
+        },
+        {
+          "transaction_id": "1d8d9d54-e203-436f-9bbb-5018538d3def",
+          "truck_id": "TRK-006",
+          "date": "2026-01-03T21:46:06.835255",
+          "gallons_pumped": 98.4,
+          "price_per_gallon": 3.7,
+          "total_cost": 364.08,
+          "station_name": "Flying J",
+          "station_location": "Denver, CO"
+        },
+        {
+          "transaction_id": "5caa8555-af17-4850-bbb8-25e0f88c7308",
+          "truck_id": "TRK-006",
+          "date": "2025-12-24T07:54:57.838013",
+          "gallons_pumped": 66.6,
+          "price_per_gallon": 3.627,
+          "total_cost": 241.56,
+          "station_name": "Flying J",
+          "station_location": "Nashville, TN"
+        }
+      ],
+      "maintenance_events": [
+        {
+          "event_id": "7fbf10db-394f-477a-bf07-8100a2a12688",
+          "truck_id": "TRK-006",
+          "event_date": "2026-05-04",
+          "event_type": "Oil Change",
+          "mileage_at_event": 269035.5,
+          "notes": null
+        },
+        {
+          "event_id": "a7e4e3d3-dbe5-49fe-a908-0846d4e6b63f",
+          "truck_id": "TRK-006",
+          "event_date": "2026-01-12",
+          "event_type": "Brake Inspection",
+          "mileage_at_event": 256069.7,
+          "notes": null
+        },
+        {
+          "event_id": "527ea400-883e-4496-ba51-f85695b26faf",
+          "truck_id": "TRK-006",
+          "event_date": "2025-10-04",
+          "event_type": "Full Service",
+          "mileage_at_event": 243284.9,
+          "notes": null
+        }
+      ]
+    },
+    {
+      "truck_id": "TRK-007",
+      "license_plate": "TN-395ZWA",
+      "model": "Volvo VNL 760",
+      "year": 2019,
+      "status": "active",
+      "current_mileage": 279938.8,
+      "mileage_at_last_service": 275405.8,
+      "miles_since_service": 4533.0,
+      "last_maintenance_date": "2026-05-02",
+      "last_oil_check_date": "2026-04-04",
+      "oil_reserve_level_pct": 4.6,
+      "tire_pressure_fl": 110.6,
+      "tire_pressure_fr": 110.6,
+      "tire_pressure_rl": 98.7,
+      "tire_pressure_rr": 98.7,
+      "tire_pressure": {
+        "fl": 110.6,
+        "fr": 110.6,
+        "rl": 98.7,
+        "rr": 98.7
+      },
+      "has_low_tire_pressure": false,
+      "has_low_oil": true,
+      "fuel_logs": [
+        {
+          "transaction_id": "86bb6da5-009e-4830-9ff2-cda9935f8563",
+          "truck_id": "TRK-007",
+          "date": "2026-05-16T03:28:50.669341",
+          "gallons_pumped": 134.9,
+          "price_per_gallon": 4.13,
+          "total_cost": 557.14,
+          "station_name": "Casey's General Store",
+          "station_location": "Des Moines, IA"
+        },
+        {
+          "transaction_id": "5a88578f-51be-4b06-9a3b-78299ee7eeaa",
+          "truck_id": "TRK-007",
+          "date": "2026-05-09T23:07:54.972526",
+          "gallons_pumped": 105.7,
+          "price_per_gallon": 3.941,
+          "total_cost": 416.56,
+          "station_name": "Speedway",
+          "station_location": "Columbus, OH"
+        },
+        {
+          "transaction_id": "f87a5142-58e8-4593-876e-86c5727bbe2b",
+          "truck_id": "TRK-007",
+          "date": "2026-04-19T12:21:03.281281",
+          "gallons_pumped": 69.7,
+          "price_per_gallon": 3.741,
+          "total_cost": 260.75,
+          "station_name": "Pilot Travel Center",
+          "station_location": "Memphis, TN"
+        },
+        {
+          "transaction_id": "0f19e777-6edb-452a-9ee2-9e6f9e655803",
+          "truck_id": "TRK-007",
+          "date": "2026-04-14T07:41:14.448800",
+          "gallons_pumped": 145.8,
+          "price_per_gallon": 3.821,
+          "total_cost": 557.1,
+          "station_name": "Love's Travel Stop",
+          "station_location": "Oklahoma City, OK"
+        },
+        {
+          "transaction_id": "9e37ad72-d118-4ff3-bb80-2f4e5c1848e2",
+          "truck_id": "TRK-007",
+          "date": "2026-03-18T21:24:34.272946",
+          "gallons_pumped": 138.6,
+          "price_per_gallon": 3.874,
+          "total_cost": 536.94,
+          "station_name": "TA Travel Center",
+          "station_location": "Houston, TX"
+        },
+        {
+          "transaction_id": "029f6504-bbbf-4752-9942-4085920f932c",
+          "truck_id": "TRK-007",
+          "date": "2026-02-22T03:45:42.173889",
+          "gallons_pumped": 114.8,
+          "price_per_gallon": 4.035,
+          "total_cost": 463.22,
+          "station_name": "Speedway",
+          "station_location": "Columbus, OH"
+        },
+        {
+          "transaction_id": "f2866307-7e6e-49df-8ed4-bff7f045c99e",
+          "truck_id": "TRK-007",
+          "date": "2026-02-17T02:50:20.696654",
+          "gallons_pumped": 110.5,
+          "price_per_gallon": 3.715,
+          "total_cost": 410.51,
+          "station_name": "Pilot Travel Center",
+          "station_location": "Memphis, TN"
+        },
+        {
+          "transaction_id": "5e27143c-7248-4c67-b6dc-e40dde22bc63",
+          "truck_id": "TRK-007",
+          "date": "2026-01-25T07:18:15.112270",
+          "gallons_pumped": 147.2,
+          "price_per_gallon": 3.966,
+          "total_cost": 583.8,
+          "station_name": "Love's Travel Stop",
+          "station_location": "Oklahoma City, OK"
+        },
+        {
+          "transaction_id": "fb3b08fa-0ffa-4fbf-aea8-a122b07e5611",
+          "truck_id": "TRK-007",
+          "date": "2026-01-21T07:35:28.004328",
+          "gallons_pumped": 93.5,
+          "price_per_gallon": 3.612,
+          "total_cost": 337.72,
+          "station_name": "Flying J",
+          "station_location": "Nashville, TN"
+        },
+        {
+          "transaction_id": "03ab3131-263b-414e-a710-bdb9d9f6f89c",
+          "truck_id": "TRK-007",
+          "date": "2026-01-18T06:17:57.581805",
+          "gallons_pumped": 111.7,
+          "price_per_gallon": 3.916,
+          "total_cost": 437.42,
+          "station_name": "Love's Travel Stop",
+          "station_location": "Dallas, TX"
+        },
+        {
+          "transaction_id": "64d90b2c-becc-450f-99dc-367d4d47555f",
+          "truck_id": "TRK-007",
+          "date": "2025-12-13T08:07:24.461591",
+          "gallons_pumped": 133.7,
+          "price_per_gallon": 3.96,
+          "total_cost": 529.45,
+          "station_name": "Love's Travel Stop",
+          "station_location": "Oklahoma City, OK"
+        }
+      ],
+      "maintenance_events": [
+        {
+          "event_id": "f9907a42-3761-4125-90bb-e326d4bc1356",
+          "truck_id": "TRK-007",
+          "event_date": "2026-05-02",
+          "event_type": "Filter Replacement",
+          "mileage_at_event": 271591.4,
+          "notes": null
+        },
+        {
+          "event_id": "f36cf445-83f2-4ea0-90f2-6377ddbc8c69",
+          "truck_id": "TRK-007",
+          "event_date": "2026-01-04",
+          "event_type": "Tire Rotation",
+          "mileage_at_event": 254442.4,
+          "notes": null
+        },
+        {
+          "event_id": "f4faf33d-2f38-4720-a906-5ae2bc7222ff",
+          "truck_id": "TRK-007",
+          "event_date": "2025-12-11",
+          "event_type": "Pre-Trip Inspection",
+          "mileage_at_event": 242230.2,
+          "notes": null
+        },
+        {
+          "event_id": "2243de4b-1d4c-4c06-aea6-556a542c4354",
+          "truck_id": "TRK-007",
+          "event_date": "2025-06-30",
+          "event_type": "Brake Inspection",
+          "mileage_at_event": 232511.1,
+          "notes": null
+        }
+      ]
+    },
+    {
+      "truck_id": "TRK-008",
+      "license_plate": "AZ-498GNE",
+      "model": "Volvo VNL 760",
+      "year": 2022,
+      "status": "active",
+      "current_mileage": 369685.1,
+      "mileage_at_last_service": 367015.8,
+      "miles_since_service": 2669.3,
+      "last_maintenance_date": "2026-04-01",
+      "last_oil_check_date": "2026-04-26",
+      "oil_reserve_level_pct": 8.3,
+      "tire_pressure_fl": 107.4,
+      "tire_pressure_fr": 107.4,
+      "tire_pressure_rl": 99.9,
+      "tire_pressure_rr": 99.9,
+      "tire_pressure": {
+        "fl": 107.4,
+        "fr": 107.4,
+        "rl": 99.9,
+        "rr": 99.9
+      },
+      "has_low_tire_pressure": false,
+      "has_low_oil": true,
+      "fuel_logs": [
+        {
+          "transaction_id": "c547ae20-993c-412d-bb0a-10a24b0f02db",
+          "truck_id": "TRK-008",
+          "date": "2026-05-18T14:33:58.799282",
+          "gallons_pumped": 74.2,
+          "price_per_gallon": 3.882,
+          "total_cost": 288.04,
+          "station_name": "Speedway",
+          "station_location": "Columbus, OH"
+        },
+        {
+          "transaction_id": "b42fd40a-dfb6-495d-a853-a68dd3249b08",
+          "truck_id": "TRK-008",
+          "date": "2026-05-13T16:42:19.386127",
+          "gallons_pumped": 99.9,
+          "price_per_gallon": 3.873,
+          "total_cost": 386.91,
+          "station_name": "Speedway",
+          "station_location": "Columbus, OH"
+        },
+        {
+          "transaction_id": "5a4bc536-7abe-414e-9430-71fa07315cb2",
+          "truck_id": "TRK-008",
+          "date": "2026-04-02T12:59:21.962601",
+          "gallons_pumped": 144.7,
+          "price_per_gallon": 3.781,
+          "total_cost": 547.11,
+          "station_name": "TA Travel Center",
+          "station_location": "Houston, TX"
+        },
+        {
+          "transaction_id": "5f943035-a4ac-4f5a-a705-b2e3637fbdac",
+          "truck_id": "TRK-008",
+          "date": "2026-03-17T08:42:01.635820",
+          "gallons_pumped": 90.7,
+          "price_per_gallon": 3.876,
+          "total_cost": 351.55,
+          "station_name": "Love's Travel Stop",
+          "station_location": "Dallas, TX"
+        },
+        {
+          "transaction_id": "2375fce0-3dc7-4b4a-bd2d-652e2322bc2b",
+          "truck_id": "TRK-008",
+          "date": "2026-03-15T15:41:25.362156",
+          "gallons_pumped": 85.5,
+          "price_per_gallon": 3.85,
+          "total_cost": 329.18,
+          "station_name": "Love's Travel Stop",
+          "station_location": "Dallas, TX"
+        },
+        {
+          "transaction_id": "ac772883-9807-4939-876f-e4030bdf5f37",
+          "truck_id": "TRK-008",
+          "date": "2026-03-13T14:20:35.835181",
+          "gallons_pumped": 84.6,
+          "price_per_gallon": 3.866,
+          "total_cost": 327.06,
+          "station_name": "Love's Travel Stop",
+          "station_location": "Oklahoma City, OK"
+        },
+        {
+          "transaction_id": "2d2d69eb-9feb-4c79-8b52-33b4c06ba666",
+          "truck_id": "TRK-008",
+          "date": "2025-12-13T19:15:16.784346",
+          "gallons_pumped": 68.3,
+          "price_per_gallon": 3.763,
+          "total_cost": 257.01,
+          "station_name": "Pilot Travel Center",
+          "station_location": "Memphis, TN"
+        }
+      ],
+      "maintenance_events": [
+        {
+          "event_id": "8d4b874e-969f-4aac-843a-bd6fc594a8d4",
+          "truck_id": "TRK-008",
+          "event_date": "2026-04-01",
+          "event_type": "Full Service",
+          "mileage_at_event": 355361.9,
+          "notes": null
+        },
+        {
+          "event_id": "f2f3e6c4-f512-4ab8-9082-fac2b38b1020",
+          "truck_id": "TRK-008",
+          "event_date": "2025-12-24",
+          "event_type": "Full Service",
+          "mileage_at_event": 344715.7,
+          "notes": null
+        },
+        {
+          "event_id": "e81ca429-a743-4658-927e-9efbdcc38df4",
+          "truck_id": "TRK-008",
+          "event_date": "2025-10-25",
+          "event_type": "Oil Change",
+          "mileage_at_event": 336623.4,
+          "notes": null
+        },
+        {
+          "event_id": "9e378dfe-b48b-4d60-a1a5-11904d7d040f",
+          "truck_id": "TRK-008",
+          "event_date": "2025-07-07",
+          "event_type": "Full Service",
+          "mileage_at_event": 307941.9,
+          "notes": null
+        },
+        {
+          "event_id": "c14b65a1-2547-4d71-beba-99e5e46f50e1",
+          "truck_id": "TRK-008",
+          "event_date": "2025-05-12",
+          "event_type": "Tire Rotation",
+          "mileage_at_event": 319415.2,
+          "notes": null
+        }
+      ]
+    },
+    {
+      "truck_id": "TRK-009",
+      "license_plate": "CO-575AHA",
+      "model": "Mack Anthem",
+      "year": 2020,
+      "status": "active",
+      "current_mileage": 445488.0,
+      "mileage_at_last_service": 442571.0,
+      "miles_since_service": 2917.0,
+      "last_maintenance_date": "2026-04-04",
+      "last_oil_check_date": "2026-05-05",
+      "oil_reserve_level_pct": 11.6,
+      "tire_pressure_fl": 105.0,
+      "tire_pressure_fr": 105.0,
+      "tire_pressure_rl": 104.0,
+      "tire_pressure_rr": 104.0,
+      "tire_pressure": {
+        "fl": 105.0,
+        "fr": 105.0,
+        "rl": 104.0,
+        "rr": 104.0
+      },
+      "has_low_tire_pressure": false,
+      "has_low_oil": true,
+      "fuel_logs": [
+        {
+          "transaction_id": "046e81e8-063b-4c1e-baf2-7c73e7f80d13",
+          "truck_id": "TRK-009",
+          "date": "2026-05-05T15:03:05.775507",
+          "gallons_pumped": 107.9,
+          "price_per_gallon": 4.082,
+          "total_cost": 440.45,
+          "station_name": "Pilot Travel Center",
+          "station_location": "Phoenix, AZ"
+        },
+        {
+          "transaction_id": "80fc9937-8855-41c2-b89b-fe1a411db24e",
+          "truck_id": "TRK-009",
+          "date": "2026-04-29T00:36:54.657941",
+          "gallons_pumped": 105.9,
+          "price_per_gallon": 3.727,
+          "total_cost": 394.69,
+          "station_name": "Pilot Travel Center",
+          "station_location": "Chicago, IL"
+        },
+        {
+          "transaction_id": "6b3271b0-a5e7-4982-afb8-47cc0003fa35",
+          "truck_id": "TRK-009",
+          "date": "2026-04-24T15:46:43.543198",
+          "gallons_pumped": 129.9,
+          "price_per_gallon": 3.638,
+          "total_cost": 472.58,
+          "station_name": "Flying J",
+          "station_location": "Nashville, TN"
+        },
+        {
+          "transaction_id": "50497d92-446c-4357-97a1-26a814afedf4",
+          "truck_id": "TRK-009",
+          "date": "2026-04-16T06:46:03.430227",
+          "gallons_pumped": 113.0,
+          "price_per_gallon": 3.96,
+          "total_cost": 447.48,
+          "station_name": "Love's Travel Stop",
+          "station_location": "Oklahoma City, OK"
+        },
+        {
+          "transaction_id": "7f3c0b7c-d41d-477b-9aeb-96edf149b585",
+          "truck_id": "TRK-009",
+          "date": "2026-04-14T03:18:01.123181",
+          "gallons_pumped": 75.6,
+          "price_per_gallon": 3.667,
+          "total_cost": 277.23,
+          "station_name": "Pilot Travel Center",
+          "station_location": "Chicago, IL"
+        },
+        {
+          "transaction_id": "8a02a67e-c916-4610-86bd-1355475a08e3",
+          "truck_id": "TRK-009",
+          "date": "2026-04-02T11:25:19.506350",
+          "gallons_pumped": 132.1,
+          "price_per_gallon": 3.745,
+          "total_cost": 494.71,
+          "station_name": "Love's Travel Stop",
+          "station_location": "Oklahoma City, OK"
+        },
+        {
+          "transaction_id": "09b429ed-0b61-4927-824b-d6f0e46169c9",
+          "truck_id": "TRK-009",
+          "date": "2026-02-08T00:28:57.825797",
+          "gallons_pumped": 86.1,
+          "price_per_gallon": 3.965,
+          "total_cost": 341.39,
+          "station_name": "Speedway",
+          "station_location": "Columbus, OH"
+        },
+        {
+          "transaction_id": "20669587-d296-4281-aa10-fa019823478a",
+          "truck_id": "TRK-009",
+          "date": "2026-01-30T15:14:43.411092",
+          "gallons_pumped": 92.6,
+          "price_per_gallon": 3.98,
+          "total_cost": 368.55,
+          "station_name": "Speedway",
+          "station_location": "Columbus, OH"
+        },
+        {
+          "transaction_id": "44508f90-1c47-4d71-a444-d5c77c39437c",
+          "truck_id": "TRK-009",
+          "date": "2026-01-21T17:57:17.709516",
+          "gallons_pumped": 99.3,
+          "price_per_gallon": 3.603,
+          "total_cost": 357.78,
+          "station_name": "Flying J",
+          "station_location": "Nashville, TN"
+        },
+        {
+          "transaction_id": "79cec165-274c-4b75-afad-cbe4b4f44f73",
+          "truck_id": "TRK-009",
+          "date": "2026-01-08T17:05:46.061133",
+          "gallons_pumped": 133.4,
+          "price_per_gallon": 3.889,
+          "total_cost": 518.79,
+          "station_name": "TA Travel Center",
+          "station_location": "Houston, TX"
+        },
+        {
+          "transaction_id": "e0cff2b6-292a-4631-83aa-b5d370118275",
+          "truck_id": "TRK-009",
+          "date": "2026-01-06T06:29:38.917041",
+          "gallons_pumped": 132.6,
+          "price_per_gallon": 3.77,
+          "total_cost": 499.9,
+          "station_name": "Pilot Travel Center",
+          "station_location": "Chicago, IL"
+        },
+        {
+          "transaction_id": "d408bba5-73b7-4264-8dae-788f3097bca7",
+          "truck_id": "TRK-009",
+          "date": "2026-01-01T09:30:55.813311",
+          "gallons_pumped": 111.8,
+          "price_per_gallon": 4.01,
+          "total_cost": 448.32,
+          "station_name": "Love's Travel Stop",
+          "station_location": "Kansas City, MO"
+        },
+        {
+          "transaction_id": "fd6b2b56-1b50-4484-af06-eaf05d388d28",
+          "truck_id": "TRK-009",
+          "date": "2025-12-30T23:17:08.570420",
+          "gallons_pumped": 127.1,
+          "price_per_gallon": 3.84,
+          "total_cost": 488.06,
+          "station_name": "Love's Travel Stop",
+          "station_location": "Dallas, TX"
+        }
+      ],
+      "maintenance_events": [
+        {
+          "event_id": "7cb6c791-b5bf-4eaa-bb7d-5a397991a3a7",
+          "truck_id": "TRK-009",
+          "event_date": "2026-04-04",
+          "event_type": "Full Service",
+          "mileage_at_event": 428365.4,
+          "notes": null
+        },
+        {
+          "event_id": "5d1b31a3-329f-4ad0-b061-d18e419cb88f",
+          "truck_id": "TRK-009",
+          "event_date": "2025-12-16",
+          "event_type": "Filter Replacement",
+          "mileage_at_event": 418239.7,
+          "notes": null
+        },
+        {
+          "event_id": "4e1df094-6b9f-4366-8b9a-3f5a2864fcd0",
+          "truck_id": "TRK-009",
+          "event_date": "2025-08-31",
+          "event_type": "Oil Check",
+          "mileage_at_event": 404310.3,
+          "notes": null
+        }
+      ]
+    },
+    {
+      "truck_id": "TRK-010",
+      "license_plate": "MO-789NDR",
+      "model": "Mack Anthem",
+      "year": 2023,
+      "status": "active",
+      "current_mileage": 451994.0,
+      "mileage_at_last_service": 430471.5,
+      "miles_since_service": 21522.5,
+      "last_maintenance_date": "2026-03-13",
+      "last_oil_check_date": "2026-05-02",
+      "oil_reserve_level_pct": 88.9,
+      "tire_pressure_fl": 110.3,
+      "tire_pressure_fr": 110.3,
+      "tire_pressure_rl": 100.4,
+      "tire_pressure_rr": 100.4,
+      "tire_pressure": {
+        "fl": 110.3,
+        "fr": 110.3,
+        "rl": 100.4,
+        "rr": 100.4
+      },
+      "has_low_tire_pressure": false,
+      "has_low_oil": false,
+      "fuel_logs": [
+        {
+          "transaction_id": "c445ad5a-8379-4411-8b9c-623b3dd1a450",
+          "truck_id": "TRK-010",
+          "date": "2026-05-17T21:09:01.124418",
+          "gallons_pumped": 134.9,
+          "price_per_gallon": 3.887,
+          "total_cost": 524.36,
+          "station_name": "Love's Travel Stop",
+          "station_location": "Kansas City, MO"
+        },
+        {
+          "transaction_id": "0f98e0cf-ef56-4f93-b196-694c25fd5b54",
+          "truck_id": "TRK-010",
+          "date": "2026-03-28T20:52:41.079037",
+          "gallons_pumped": 66.7,
+          "price_per_gallon": 3.824,
+          "total_cost": 255.06,
+          "station_name": "TA Travel Center",
+          "station_location": "Atlanta, GA"
+        },
+        {
+          "transaction_id": "a3ea008d-33e3-4bf3-b1bb-0419e64f3a8a",
+          "truck_id": "TRK-010",
+          "date": "2026-03-14T01:00:40.284931",
+          "gallons_pumped": 107.0,
+          "price_per_gallon": 4.084,
+          "total_cost": 436.99,
+          "station_name": "Pilot Travel Center",
+          "station_location": "Phoenix, AZ"
+        },
+        {
+          "transaction_id": "ba6abaf4-e39e-4ff1-a424-b4981c5947f4",
+          "truck_id": "TRK-010",
+          "date": "2026-03-13T13:40:35.887585",
+          "gallons_pumped": 87.3,
+          "price_per_gallon": 3.788,
+          "total_cost": 330.69,
+          "station_name": "Love's Travel Stop",
+          "station_location": "Kansas City, MO"
+        },
+        {
+          "transaction_id": "689aa74a-4985-4fb1-9080-f4beb826dd7e",
+          "truck_id": "TRK-010",
+          "date": "2026-03-12T07:03:44.397670",
+          "gallons_pumped": 132.9,
+          "price_per_gallon": 4.203,
+          "total_cost": 558.58,
+          "station_name": "Pilot Travel Center",
+          "station_location": "Phoenix, AZ"
+        },
+        {
+          "transaction_id": "831db3d9-95fb-45ce-93c1-a540be1090a5",
+          "truck_id": "TRK-010",
+          "date": "2026-03-10T02:16:04.838230",
+          "gallons_pumped": 109.9,
+          "price_per_gallon": 3.992,
+          "total_cost": 438.72,
+          "station_name": "Speedway",
+          "station_location": "Columbus, OH"
+        },
+        {
+          "transaction_id": "9e7c97aa-9913-4d08-b286-9769fd5b6ab3",
+          "truck_id": "TRK-010",
+          "date": "2026-02-20T20:13:35.271260",
+          "gallons_pumped": 117.2,
+          "price_per_gallon": 4.13,
+          "total_cost": 484.04,
+          "station_name": "Casey's General Store",
+          "station_location": "Des Moines, IA"
+        },
+        {
+          "transaction_id": "0b159e6f-81d9-44e8-a579-a06a2bdbedd9",
+          "truck_id": "TRK-010",
+          "date": "2026-02-13T23:24:55.102118",
+          "gallons_pumped": 105.1,
+          "price_per_gallon": 3.939,
+          "total_cost": 413.99,
+          "station_name": "Casey's General Store",
+          "station_location": "Des Moines, IA"
+        },
+        {
+          "transaction_id": "cb85a021-c9eb-4da2-a9e5-b12d5a5300f0",
+          "truck_id": "TRK-010",
+          "date": "2026-02-07T00:08:02.516545",
+          "gallons_pumped": 63.5,
+          "price_per_gallon": 3.992,
+          "total_cost": 253.49,
+          "station_name": "Pilot Travel Center",
+          "station_location": "Phoenix, AZ"
+        },
+        {
+          "transaction_id": "46c1985b-1a76-4748-8ce0-10b78cad086a",
+          "truck_id": "TRK-010",
+          "date": "2026-01-10T01:33:57.782459",
+          "gallons_pumped": 135.4,
+          "price_per_gallon": 3.557,
+          "total_cost": 481.62,
+          "station_name": "Flying J",
+          "station_location": "Denver, CO"
+        },
+        {
+          "transaction_id": "7076c18e-dc22-4427-aa35-3bddb9da3cfa",
+          "truck_id": "TRK-010",
+          "date": "2025-12-22T22:24:43.851684",
+          "gallons_pumped": 94.9,
+          "price_per_gallon": 3.665,
+          "total_cost": 347.81,
+          "station_name": "Pilot Travel Center",
+          "station_location": "Memphis, TN"
+        },
+        {
+          "transaction_id": "dab9b889-4977-4128-bce8-4a486400fb43",
+          "truck_id": "TRK-010",
+          "date": "2025-12-13T22:39:38.210130",
+          "gallons_pumped": 88.5,
+          "price_per_gallon": 3.944,
+          "total_cost": 349.04,
+          "station_name": "Speedway",
+          "station_location": "Columbus, OH"
+        },
+        {
+          "transaction_id": "1d18cb45-f19a-4c2f-968a-66f66631ff61",
+          "truck_id": "TRK-010",
+          "date": "2025-12-12T20:38:37.855638",
+          "gallons_pumped": 68.1,
+          "price_per_gallon": 3.668,
+          "total_cost": 249.79,
+          "station_name": "Flying J",
+          "station_location": "Nashville, TN"
+        }
+      ],
+      "maintenance_events": [
+        {
+          "event_id": "f5d5b987-35f7-4da6-b826-e46b39ec7b98",
+          "truck_id": "TRK-010",
+          "event_date": "2026-03-13",
+          "event_type": "Pre-Trip Inspection",
+          "mileage_at_event": 435847.2,
+          "notes": null
+        },
+        {
+          "event_id": "e8570de5-d334-4fa0-bc32-0308590037f4",
+          "truck_id": "TRK-010",
+          "event_date": "2025-12-22",
+          "event_type": "Full Service",
+          "mileage_at_event": 420276.6,
+          "notes": null
+        },
+        {
+          "event_id": "738f7f8f-9564-4a6b-b0a5-e739eef48605",
+          "truck_id": "TRK-010",
+          "event_date": "2025-09-04",
+          "event_type": "Filter Replacement",
+          "mileage_at_event": 408320.3,
+          "notes": null
+        },
+        {
+          "event_id": "d522d76b-b27d-4f8c-91c1-8638837cb89e",
+          "truck_id": "TRK-010",
+          "event_date": "2025-07-28",
+          "event_type": "Filter Replacement",
+          "mileage_at_event": 395681.5,
+          "notes": null
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "station_name": "Flying J",
+      "station_location": "Denver, CO",
+      "avg_price_per_gallon": 3.573,
+      "latest_price": 3.663,
+      "transaction_count": 5,
+      "last_seen": "2026-05-25T10:35:28.174319"
+    },
+    {
+      "station_name": "Flying J",
+      "station_location": "Nashville, TN",
+      "avg_price_per_gallon": 3.612,
+      "latest_price": 3.672,
+      "transaction_count": 9,
+      "last_seen": "2026-05-23T03:42:19.402522"
+    },
+    {
+      "station_name": "Pilot Travel Center",
+      "station_location": "Memphis, TN",
+      "avg_price_per_gallon": 3.698,
+      "latest_price": 3.646,
+      "transaction_count": 7,
+      "last_seen": "2026-05-27T06:12:55.154550"
+    },
+    {
+      "station_name": "Pilot Travel Center",
+      "station_location": "Chicago, IL",
+      "avg_price_per_gallon": 3.766,
+      "latest_price": 3.793,
+      "transaction_count": 9,
+      "last_seen": "2026-05-24T20:22:53.728315"
+    },
+    {
+      "station_name": "TA Travel Center",
+      "station_location": "Atlanta, GA",
+      "avg_price_per_gallon": 3.789,
+      "latest_price": 3.919,
+      "transaction_count": 4,
+      "last_seen": "2026-05-24T22:12:05.482894"
+    },
+    {
+      "station_name": "TA Travel Center",
+      "station_location": "Houston, TX",
+      "avg_price_per_gallon": 3.81,
+      "latest_price": 3.938,
+      "transaction_count": 10,
+      "last_seen": "2026-05-22T17:50:04.974637"
+    },
+    {
+      "station_name": "Love's Travel Stop",
+      "station_location": "Oklahoma City, OK",
+      "avg_price_per_gallon": 3.882,
+      "latest_price": 3.77,
+      "transaction_count": 12,
+      "last_seen": "2026-05-19T20:06:29.561969"
+    },
+    {
+      "station_name": "Love's Travel Stop",
+      "station_location": "Kansas City, MO",
+      "avg_price_per_gallon": 3.937,
+      "latest_price": 3.929,
+      "transaction_count": 6,
+      "last_seen": "2026-05-18T04:43:21.416588"
+    },
+    {
+      "station_name": "Speedway",
+      "station_location": "Columbus, OH",
+      "avg_price_per_gallon": 3.948,
+      "latest_price": 4.018,
+      "transaction_count": 12,
+      "last_seen": "2026-05-21T04:10:07.296437"
+    },
+    {
+      "station_name": "Love's Travel Stop",
+      "station_location": "Dallas, TX",
+      "avg_price_per_gallon": 3.982,
+      "latest_price": 3.997,
+      "transaction_count": 6,
+      "last_seen": "2026-05-25T22:47:59.055390"
+    },
+    {
+      "station_name": "Casey's General Store",
+      "station_location": "Des Moines, IA",
+      "avg_price_per_gallon": 4.025,
+      "latest_price": 4.002,
+      "transaction_count": 12,
+      "last_seen": "2026-05-22T13:49:29.525773"
+    },
+    {
+      "station_name": "Pilot Travel Center",
+      "station_location": "Phoenix, AZ",
+      "avg_price_per_gallon": 4.085,
+      "latest_price": 3.999,
+      "transaction_count": 13,
+      "last_seen": "2026-05-24T07:32:30.582973"
+    }
+  ],
+  "summary": {
+    "total_trucks": 10,
+    "active_trucks": 10,
+    "maintenance_trucks": 0,
+    "out_of_service_trucks": 0,
+    "low_tire_pressure_count": 5,
+    "low_oil_count": 4,
+    "overdue_maintenance_count": 1,
+    "avg_fuel_price_last_30_days": 3.869,
+    "cheapest_station": {
+      "station_name": "Flying J",
+      "station_location": "Denver, CO",
+      "avg_price_per_gallon": 3.573,
+      "latest_price": 3.663,
+      "transaction_count": 5,
+      "last_seen": "2026-05-25T10:35:28.174319"
+    }
+  }
+}
