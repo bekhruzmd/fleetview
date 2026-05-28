@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- Green rounded background -->
+  <rect width="32" height="32" rx="7" fill="#10b981"/>
+  <!-- Trailer / cargo box -->
+  <rect x="3" y="11" width="16" height="11" rx="1.5" fill="white"/>
+  <!-- Cab -->
+  <path d="M19 14 L19 22 L28 22 L28 16.5 L24.5 14 Z" fill="white"/>
+  <!-- Cab window -->
+  <path d="M20.5 15.2 L20.5 18 L26.5 18 L26.5 16.8 L24 15.2 Z" fill="#10b981"/>
+  <!-- Wheel left -->
+  <circle cx="8.5" cy="23" r="2.8" fill="#10b981" stroke="white" stroke-width="1.5"/>
+  <circle cx="8.5" cy="23" r="1" fill="white"/>
+  <!-- Wheel right -->
+  <circle cx="23" cy="23" r="2.8" fill="#10b981" stroke="white" stroke-width="1.5"/>
+  <circle cx="23" cy="23" r="1" fill="white"/>
+</svg>
