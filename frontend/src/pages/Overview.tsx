@@ -39,7 +39,7 @@ export default function Overview() {
     });
 
   return (
-    <div className="p-8 max-w-screen-xl">
+    <div className="p-4 md:p-8 max-w-screen-xl">
       {/* Page header */}
       <div className="flex items-start justify-between flex-wrap gap-4 mb-8">
         <div>

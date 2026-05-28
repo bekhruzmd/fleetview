@@ -80,7 +80,7 @@ export default function TruckDetail() {
       (Date.now() - new Date(truck.last_maintenance_date).getTime()) / 86400000 > 90);
 
   return (
-    <div className="p-8 max-w-5xl">
+    <div className="p-4 md:p-8 max-w-5xl">
       <button
         onClick={() => navigate("/overview")}
         className="flex items-center gap-1.5 text-xs text-gray-400 hover:text-gray-700 transition-colors mb-6 font-medium"
