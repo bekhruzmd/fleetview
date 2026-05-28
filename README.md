@@ -30,13 +30,11 @@ python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 python seed.py        # populate the database (run once)
 uvicorn app.main:app --reload
-# → http://localhost:8000  |  API docs: /docs
 
 # Frontend
 cd frontend
 npm install
 npm run dev
-# → http://localhost:5173
 
 # Tests
 cd backend
