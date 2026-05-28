@@ -1,3 +1,4 @@
+import { staticApi } from "../data/staticClient";
 import type {
   Truck,
   TruckDetail,
@@ -6,6 +7,8 @@ import type {
   CheapestStation,
   DashboardSummary,
 } from "../types";
+
+const IS_STATIC = import.meta.env.VITE_STATIC === "true";
 
 const BASE = "/api";
 
@@ -35,11 +38,8 @@ async function patch<T>(path: string, body: unknown): Promise<T> {
   return res.json();
 }
 
-export const api = {
-  // Dashboard
+const liveApi = {
   getSummary: () => get<DashboardSummary>("/dashboard/summary"),
-
-  // Trucks
   getTrucks: (status?: string) =>
     get<Truck[]>(`/trucks${status ? `?status=${status}` : ""}`),
   getTruck: (id: string) => get<TruckDetail>(`/trucks/${id}`),
@@ -47,18 +47,16 @@ export const api = {
     patch<Truck>(`/trucks/${id}/telemetry`, data),
   updateStatus: (id: string, status: string) =>
     patch<{ truck_id: string; status: string }>(`/trucks/${id}/status?status=${status}`, {}),
-
-  // Fuel
   getFuelLogs: (truckId: string) =>
     get<FuelLog[]>(`/trucks/${truckId}/fuel-logs`),
   addFuelLog: (truckId: string, data: object) =>
     post<FuelLog>(`/trucks/${truckId}/fuel-logs`, data),
   getCheapestStations: (days = 30) =>
     get<CheapestStation[]>(`/fuel/cheapest-stations?days=${days}`),
-
-  // Maintenance
   getMaintenance: (truckId: string) =>
     get<MaintenanceEvent[]>(`/trucks/${truckId}/maintenance`),
   addMaintenance: (truckId: string, data: object) =>
     post<MaintenanceEvent>(`/trucks/${truckId}/maintenance`, data),
 };
+
+export const api = IS_STATIC ? staticApi : liveApi;

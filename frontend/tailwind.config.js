@@ -3,15 +3,11 @@ export default {
   content: ["./index.html", "./src/**/*.{js,ts,jsx,tsx}"],
   theme: {
     extend: {
+      fontFamily: {
+        sans: ["Inter", "system-ui", "sans-serif"],
+      },
       colors: {
-        fleet: {
-          sidebar: "#0f172a",
-          "sidebar-hover": "#1e293b",
-          active: "#10b981",
-          maintenance: "#f59e0b",
-          "out-of-service": "#ef4444",
-          alert: "#ef4444",
-        },
+        sidebar: "#0d1117",
       },
     },
   },

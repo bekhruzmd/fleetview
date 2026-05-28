@@ -4,28 +4,37 @@
 
 @layer base {
   body {
-    @apply bg-slate-50 text-slate-800 antialiased;
+    @apply bg-gray-50 text-gray-900 antialiased;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
   }
 }
 
 @layer components {
-  .stat-card {
-    @apply bg-white rounded-xl shadow-sm border border-slate-100 p-5;
-  }
-
-  .alert-card {
-    @apply bg-white rounded-xl shadow-sm border-l-4 p-4 flex items-center gap-3;
+  .card {
+    @apply bg-white rounded-2xl border border-gray-200 p-6;
   }
 
   .badge-active {
-    @apply bg-emerald-100 text-emerald-700 text-xs font-semibold px-2.5 py-0.5 rounded-full;
+    @apply inline-flex items-center gap-1.5 bg-emerald-50 text-emerald-700 text-xs font-semibold px-2.5 py-1 rounded-full border border-emerald-200;
   }
 
   .badge-maintenance {
-    @apply bg-amber-100 text-amber-700 text-xs font-semibold px-2.5 py-0.5 rounded-full;
+    @apply inline-flex items-center gap-1.5 bg-amber-50 text-amber-700 text-xs font-semibold px-2.5 py-1 rounded-full border border-amber-200;
   }
 
   .badge-out_of_service {
-    @apply bg-red-100 text-red-700 text-xs font-semibold px-2.5 py-0.5 rounded-full;
+    @apply inline-flex items-center gap-1.5 bg-red-50 text-red-700 text-xs font-semibold px-2.5 py-1 rounded-full border border-red-200;
+  }
+
+  .pill-btn {
+    @apply px-3 py-1.5 text-xs font-medium rounded-full transition-all duration-150;
+  }
+
+  .pill-btn-active {
+    @apply bg-gray-900 text-white;
+  }
+
+  .pill-btn-inactive {
+    @apply bg-white text-gray-500 border border-gray-200 hover:border-gray-400 hover:text-gray-700;
   }
 }
